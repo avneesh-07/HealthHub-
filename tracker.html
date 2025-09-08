@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tracker | HealthHub</title>
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>HealthHub</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="bmi.html">BMI Calculator</a></li>
+        <li><a href="workouts.html">Workout Plans</a></li>
+        <li><a href="recipes.html">Healthy Recipes</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="tracker-section">
+    <h2>Daily Health Tracker 💧</h2>
+
+    <!-- Water Tracker -->
+    <div class="water-tracker">
+      <h3>Water Intake</h3>
+      <p id="water-count">0 / 8 glasses</p>
+      <button onclick="addGlass()">Add a Glass</button>
+      <button onclick="resetWater()">Reset</button>
+    </div>
+
+    <!-- Fitness Goals -->
+    <div class="fitness-goals">
+      <h3>Set Your Fitness Goals</h3>
+      <input type="number" id="targetWeight" placeholder="Target Weight (kg)">
+      <input type="number" id="dailySteps" placeholder="Step Goal per Day">
+      <button onclick="saveGoals()">Save Goals</button>
+      <p id="saved-goals"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 HealthHub by Avneesh Kumar</p>
+  </footer>
+
+  <script src="js/tracker.js"></script>
+</body>
+</html>

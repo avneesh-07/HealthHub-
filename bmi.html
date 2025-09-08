@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator | HealthHub</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>HealthHub</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="workouts.html">Workout Plans</a></li>
+        <li><a href="recipes.html">Healthy Recipes</a></li>
+        <li><a href="tracker.html">Tracker</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="bmi-section">
+    <h2>Body Mass Index (BMI) Calculator</h2>
+    <div class="bmi-form">
+      <input type="number" id="weight" placeholder="Enter weight in kg">
+      <input type="number" id="height" placeholder="Enter height in cm">
+      <button onclick="calculateBMI()">Calculate BMI</button>
+    </div>
+    <div id="bmi-result"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 HealthHub by Avneesh Kumar</p>
+  </footer>
+
+  <script src="js/bmi.js"></script>
+</body>
+</html>

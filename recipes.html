@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Healthy Recipes | HealthHub</title>
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>HealthHub</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="bmi.html">BMI Calculator</a></li>
+        <li><a href="workouts.html">Workout Plans</a></li>
+        <li><a href="tracker.html">Tracker</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="recipe-section">
+    <h2>Healthy Recipes 🍲</h2>
+    <div class="filters">
+      <button onclick="filterRecipes('all')">All</button>
+      <button onclick="filterRecipes('veg')">Veg</button>
+      <button onclick="filterRecipes('non-veg')">Non-Veg</button>
+      <button onclick="filterRecipes('quick')">Quick</button>
+    </div>
+
+    <div id="recipe-container" class="recipe-container">
+      <!-- Recipe cards added by JS -->
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 HealthHub by Avneesh Kumar</p>
+  </footer>
+
+  <script src="js/recipes.js"></script>
+</body>
+</html>
